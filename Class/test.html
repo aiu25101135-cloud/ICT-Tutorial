@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">    
+    <head>
+        <title>JS</title>
+    </head>
+    <body>  
+         <h2>Student Greeting</h2>
+
+         <input type="text" id="name" placeholder="Enter your name">
+         <button onclick="greetStudent()">Greet</button>
+
+         <h3 id="result"></h3>
+
+        <script>
+            function greetStudent() {
+                let name = document.getElementById("name").value;
+                document.getElementById("result").innerText = "Welcome, " + name ;
+            }
+        </script>
+
+    </body>
+
+</html>
