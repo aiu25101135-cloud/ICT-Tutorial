@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Programme Selection</title>
+</head>
+<body>
+  <h1>Programme Selection</h1>
+  <label for="programme">Choose a programme:</label>
+  <select id="programme">
+    <option value="">-- Select a programme --</option>
+    <option value="FIA">Foundation in Arts (FIA)</option>
+    <option value="FIC">Foundation in Computing (FIC)</option>
+  </select>
+
+  <h2 id="progName"></h2>
+  <p id="progDesc"></p>
+  <script>
+    const programmes = {
+      FIA: {
+        name: "Foundation in Arts (FIA)",
+        description: "A pre-university programme that prepares students for degrees in areas such as business, communication and social sciences."
+      },
+      FIC: {
+        name: "Foundation in Computing (FIC)",
+        description: "A pre-university programme that introduces programming, mathematics and computer systems to prepare students for computing degrees."
+      }
+    };
+    document.getElementById("programme").addEventListener("change", function () {
+      const selected = programmes[this.value];
+      document.getElementById("progName").textContent = selected ? selected.name : "";
+      document.getElementById("progDesc").textContent = selected ? selected.description : "";
+    });
+  </script>
+</body>
+</html>

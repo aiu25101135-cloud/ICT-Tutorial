@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Course Fee Calculator</title>
+</head>
+<body>
+
+    <h1>Course Fee Calculator</h1>
+
+    <script>
+        // Course fee and discount rate
+        const courseFee = 3000;
+        const discountRate = 0.10;
+
+        // Ask the student if they registered early
+        let earlyRegistration = prompt(
+            "Did you register early? Enter yes or no:"
+        );
+
+        let discountAmount = 0;
+        let finalFee = courseFee;
+
+        // Calculate discount if the student registered early
+        if (earlyRegistration.toLowerCase() === "yes") {
+            discountAmount = courseFee * discountRate;
+            finalFee = courseFee - discountAmount;
+        }
+
+        // Display the fee information
+        console.log("Original Fee: RM" + courseFee);
+        console.log("Discount Amount: RM" + discountAmount);
+        console.log("Final Course Fee: RM" + finalFee);
+    </script>
+
+</body>
+</html>
